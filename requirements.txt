@@ -1,0 +1,2 @@
+fastapi uvicorn python-dotenv sentence-transformers faiss-cpu
+google-generativeai pydantic python-multipart jinja2
